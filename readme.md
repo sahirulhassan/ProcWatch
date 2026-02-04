@@ -128,7 +128,9 @@ Each process displays:
 ## 📝 Notes
 
 - **Permissions:** Some processes may require elevated privileges (administrator/root) to view or terminate.
-- **Platform-specific:** Disk usage defaults to "C:/" on Windows. Modify the path in the code for other operating systems.
+- **Platform-specific:** Disk usage defaults to "C:/" on Windows. For Linux/macOS, modify the disk path in the code:
+  - In `ProcWatch.py` (line 29) and `ProcWatchNanoV2.4.py` (line 31)
+  - Change `"C:/"` to `"/"` for Unix-based systems
 - **Auto-refresh:** GUI version refreshes every 10 seconds, TUI version every 8 seconds.
 
 ## 🤝 Contributing
